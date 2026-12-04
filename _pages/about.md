@@ -12,6 +12,7 @@ I am currently a special professor in the School of Information Science and Tech
 
 ## News
 * 2026.10 one paper accepted to TVCG 
+* 2026.06 One paper accepted to TPAMI  
 * 2025.12 One paper accepted to TPAMI  
 * 2025.07 One paper accepted to TPAMI 
 * 2024.12 one paper accepted to TVCG 
